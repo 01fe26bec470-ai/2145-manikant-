@@ -66,3 +66,4 @@ except subprocess.TimeoutExpired:
     print("The ping test took too long and was stopped.")
 except Exception as error:
     print("Error:", error)
+
